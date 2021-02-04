@@ -1,6 +1,6 @@
 # Second step
 
-The next step is to turn script #0 into a daemon ( 😈 ) that:
+The next step is to turn script #0 into a daemon (😈 ) that:
 
 1. Wakes up periodically
 1. Searches for any HTML files in the relevant directory
